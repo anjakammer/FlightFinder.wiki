@@ -1,4 +1,3 @@
-##Issues
 We use issues for keeping track of feature requests and bugs
 
 **Using Github issues**
